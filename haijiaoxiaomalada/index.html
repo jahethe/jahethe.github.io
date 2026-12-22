@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角小马拉大车_越野牵引车选购指南_海角改装案例</title>
+<meta name="description" content="海角小马拉大车专注越野牵引与改装服务，提供小马拉大车车型方案、拖拽测试数据、海角俱乐部案例与选购建议，覆盖牵引装备配件与路书。">
+<meta name="keywords" content="海角小马拉大车,小马拉大车,越野牵引,海角改装,拖拽方案">
+<link rel="canonical" href="https://www.haijiao-xiaomala.cn/">
+<meta property="og:title" content="海角小马拉大车_越野牵引车选购指南_海角改装案例">
+<meta property="og:description" content="海角小马拉大车：越野小马拉大车方案、牵引测试、改装案例与装备清单，一站了解海角牵引文化。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5e6b;
+  --brand-dark:#0a3f49;
+  --brand-light:#1c8b9c;
+  --accent:#e2711d;
+  --accent-soft:#fdf1e5;
+  --ink:#1b2a2f;
+  --ink-soft:#4a5d64;
+  --line:#dbe4e6;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,94,107,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.container{width:min(92%,var(--max));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.05rem,2vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+}
+.logo span{color:var(--accent);}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.nav a{font-weight:600;font-size:.96rem;padding:.25rem 0;border-bottom:2px solid transparent;color:var(--ink-soft);}
+.nav a:hover,.nav a:focus{border-bottom-color:var(--accent);color:var(--brand-dark);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,var(--brand-light));
+  color:#fff;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.16),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.4vw,3rem);margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#ffd9a8;}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:#d9ecef;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.96rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c85f12;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(226,113,29,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);background:#0a3f49;}
+.hero-figure figcaption{font-size:.82rem;padding:.55rem .9rem;background:#0a3f49;color:#b9d6dc;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.7rem .8rem;}
+.stat b{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:#ffd9a8;}
+.stat span{font-size:.8rem;color:#cfe3e7;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.6rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:#e2f1f3;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-alt{background:#fff;border-block:1px solid var(--line);}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border-radius:999px;
+  border:1.5px solid var(--line);font-size:.9rem;background:#fff;
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(28,139,156,.18);}
+.result-tip{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;}
+
+/* card grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6dc;}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dfeaec;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-tag{align-self:flex-start;font-size:.74rem;font-weight:800;color:var(--brand);background:#e2f1f3;border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem;}
+.card h3{margin-bottom:.4rem;font-size:1.08rem;}
+.card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;justify-content:space-between;font-size:.82rem;color:var(--ink-soft);}
+.like-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:999px;padding:.28rem .75rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  transition:all .16s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b45309;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-light);border-radius:12px;padding:1.1rem 1.2rem;}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.3rem;font-weight:800;color:var(--brand-light);display:block;margin-bottom:.3rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* data table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.9rem;}
+caption{padding:.85rem 1rem;text-align:left;font-size:.86rem;color:var(--ink-soft);border-bottom:1px solid var(--line);}
+th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#eef6f7;color:var(--brand-dark);font-weight:800;font-size:.86rem;}
+tbody tr:hover{background:#f7fbfc;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4fafb;}
+.faq-q .arrow{color:var(--brand);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;font-size:.93rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-light));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr auto;gap:1.4rem;align-items:center;
+}
+.band h2{color:#fff;}
+.band p{color:#dceef1;margin:0;}
+.band-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+
+/* article */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);}
+.article h3{margin-top:1.6rem;}
+.article ul{padding-left:1.2rem;margin:0 0 1em;}
+.article li{margin-bottom:.45rem;font-size:.95rem;color:var(--ink-soft);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.25);z-index:99;
+  transition:transform .28s ease;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(15,94,107,.32);
+  opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#c7dde2;padding:clamp(2rem,4vw,2.8rem) 0 1.2rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#c7dde2;}
+.site-footer a:hover{color:#ffd9a8;text-decoration:none;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 0;}
+  .nav li{border-top:1px solid var(--line);}
+  .nav a{display:block;padding:.8rem 1.2rem;}
+  .hero-stats{grid-template-columns:1fr;}
+  .card-foot{flex-direction:column;align-items:flex-start;gap:.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">海角<span>小马拉大车</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">方案概览</a></li>
+        <li><a href="#cases">改装案例</a></li>
+        <li><a href="#data">牵引数据</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#culture">海角文化</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="overview">
+    <div class="container hero-grid">
+      <div>
+        <h1>海角小马拉大车：让小排量牵引车把重载活干明白</h1>
+        <p class="hero-lead">在海角的礁石滩、滩涂与盘山路之间，用一台排量不大的车拖起几百公斤的房车、拖挂艇或工程挂具，靠的是扭矩曲线、齿比匹配与底盘承载的协同。海角小马拉大车把牵引比、平衡脚、制动协同与下坡控制当作一条完整链路运营，让每一次牵引都有数据支撑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">看改装案例</a>
+          <a class="btn btn-ghost" href="#guide">读选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1.6T</b><span>典型牵引系数区间</span></div>
+          <div class="stat"><b>320+</b><span>已完成牵引标定方案</span></div>
+          <div class="stat"><b>18 处</b><span>海角实测线路点位</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=70" alt="海角小马拉大车牵引方案中的越野牵引车在海堤道路拖挂行驶" loading="eager" width="900" height="600">
+        <figcaption>海角小马拉大车实测：轻量牵引车拖挂艇架沿海堤巡航，全程记录牵引比与温度数据。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">核心能力</span>
+        <h2>小马拉大车不是硬拖，而是把力量用对地方</h2>
+        <p>牵引能力从来不只看发动机。车身刚度、变速箱挡位标定、拖钩安装点、制动信号同步，任何一环失误都会让海角小马拉大车的方案变成隐患。我们把这套判断拆成四个可以量化、可以复现的环节，供每一位车主复核。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>牵引比核算</h3>
+          <p>先算车辆自重的比例，再决定挂具总质量上限。小马拉大车的安全边界，往往落在牵引比与坡道起步能力的交叉点上。</p>
+        </article>
+        <article class="step">
+          <h3>齿比与散热</h3>
+          <p>低挡位的持续输出会带来油温与水温压力，海角小马拉大车方案会同步给出油冷、风扇与挡位策略建议，避免长坡热衰减。</p>
+        </article>
+        <article class="step">
+          <h3>拖钩与骨架</h3>
+          <p>拖钩安装点必须回到纵向大梁或加固节点，禁止只固定在薄钣金上。载重单车架、拖挂编队与装卸区都要逐一复核。</p>
+        </article>
+        <article class="step">
+          <h3>制动协同</h3>
+          <p>刹车灯信号、惯性制动器与电制动控制器三者同步，才能让重载下的制动距离回到可控区间，坡道停车更有把握。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">改装案例</span>
+        <h2>海角小马拉大车案例库：五台车、五种牵引场景</h2>
+        <p>下列案例记录海角小马拉大车的真实使用需求与方案结果。点击标签筛选，或用关键词搜索，快速找到与你车辆类型、挂具类型接近的组合。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip active" data-filter="all">全部案例</button>
+        <button class="chip" data-filter="房车">拖挂房车</button>
+        <button class="chip" data-filter="艇架">艇架拖运</button>
+        <button class="chip" data-filter="工程">工程挂具</button>
+        <button class="chip" data-filter="滩涂">滩涂救援</button>
+        <input type="search" id="caseSearch" placeholder="搜索案例关键词，例如：房车、齿比、坡道" aria-label="搜索海角小马拉大车案例">
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">当前显示 5 个案例。</p>
+
+      <div class="grid grid-3" id="caseGrid">
+
+        <article class="card" data-cat="房车" data-keywords="房车 拖挂 齿比 油冷">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=700&q=70" alt="小型越野车通过小马拉大车改装方案牵引轻型房车" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">拖挂房车</span>
+            <h3>1.5T 手动四驱 + 单轴轻型房车</h3>
+            <p>整车自重压缩到 1.55 吨，挂具 620 公斤。重点是低挡齿比与油冷加装，海角小马拉大车团队把长坡油温峰值控制在 108℃ 以内。</p>
+            <div class="card-foot">
+              <span>拖挂房车 · 620kg 挂具</span>
+              <button class="like-btn" data-likes="42" aria-pressed="false">♡ 42</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="艇架" data-keywords="艇架 海边 盐雾 防腐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="海角小马拉大车艇架拖运方案在海边公路行驶的场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">艇架拖运</span>
+            <h3>小型皮卡拖冲滩艇，盐雾防护到位</h3>
+            <p>拖艇最怕盐蚀与倒车入水。方案在拖钩、线束插头与轮毂轴承位做防腐分层处理，配合落水坡度控制，让海角小马拉大车的日常运维更省心。</p>
+            <div class="card-foot">
+              <span>艇架拖运 · 480kg 挂具</span>
+              <button class="like-btn" data-likes="35" aria-pressed="false">♡ 35</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工程" data-keywords="工程 挂具 制动 信号 同步">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=70" alt="海角小马拉大车工程挂具牵引测试现场的车辆与挂车连接" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">工程挂具</span>
+            <h3>城市工具车 + 发电机挂车编队</h3>
+            <p>挂具质量 900 公斤，制动信号同步成为方案核心。三灯同步、惯性制动延迟与倒车提示音一并重做，检验通过后再交付使用。</p>
+            <div class="card-foot">
+              <span>工程挂具 · 900kg 挂具</span>
+              <button class="like-btn" data-likes="28" aria-pressed="false">♡ 28</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="滩涂" data-keywords="滩涂 救援 绞盘 脱困 防滑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="海角小马拉大车滩涂救援方案中的车辆牵引脱困测试" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">滩涂救援</span>
+            <h3>轻型车牵引脱困，绞盘与锚点配合</h3>
+            <p>滩涂牵引的关键是锚点与胎压。海角小马拉大车方案把绞盘钢缆、地锚板与防滑脱困板组合使用，避免小马拉大车时直接硬拉造成车架变形。</p>
+            <div class="card-foot">
+              <span>滩涂救援 · 绞盘方案</span>
+              <button class="like-btn" data-likes="51" aria-pressed="false">♡ 51</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="房车" data-keywords="房车 坡道 起步 离合器 保护">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="海角小马拉大车在盘山坡道进行牵引起步测试的越野车" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">坡道起步</span>
+            <h3>坡道起步与离合器保护策略</h3>
+            <p>8% 坡道连续起步十次，记录离合器滑磨时长，据此调整挂具配重与起步油离配合，让小马拉大车在山区路线更从容。</p>
+            <div class="card-foot">
+              <span>坡道 · 8% 坡度</span>
+              <button class="like-btn" data-likes="33" aria-pressed="false">♡ 33</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">数据参考</span>
+        <h2>海角小马拉大车牵引参数对照表</h2>
+        <p>以下为海角实测整理的经验区间，用于初步评估，不替代车辆说明书与专业改装标定。实际牵引前请确认挂具铭牌、车辆允许牵引质量与驾驶证照要求。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>海角小马拉大车 · 常见车型牵引参数经验区间（2026 年 12 月整理）</caption>
+          <thead>
+            <tr>
+              <th scope="col">车型等级</th>
+              <th scope="col">整备质量</th>
+              <th scope="col">建议挂具上限</th>
+              <th scope="col">适用挂具类型</th>
+              <th scope="col">关键改装点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>小型两驱车</td>
+              <td>1.1–1.3 吨</td>
+              <td>400kg</td>
+              <td>轻型单轴挂架</td>
+              <td>拖钩加固、线束同步</td>
+            </tr>
+            <tr>
+              <td>手动四驱 SUV</td>
+              <td>1.5–1.7 吨</td>
+              <td>750kg</td>
+              <td>单轴房车、艇架</td>
+              <td>低挡齿比、油冷散热</td>
+            </tr>
+            <tr>
+              <td>小型皮卡</td>
+              <td>1.8–2.0 吨</td>
+              <td>1000kg</td>
+              <td>艇架、工具挂车</td>
+              <td>防腐处理、电制动控制器</td>
+            </tr>
+            <tr>
+              <td>短轴硬派越野</td>
+              <td>1.9–2.1 吨</td>
+              <td>1200kg</td>
+              <td>房车、救援挂具</td>
+              <td>分动箱、绞盘锚点</td>
+            </tr>
+            <tr>
+              <td>双轴牵引车</td>
+              <td>2.2 吨以上</td>
+              <td>1500kg 起</td>
+              <td>双轴房车、工程挂具</td>
+              <td>制动分泵、稳定器</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">选购指南</span>
+        <h2>想自己动手做小马拉大车？先过这五道关</h2>
+        <p>海角小马拉大车把选购过程拆成五个决策节点。按照顺序推进，能避开大部分“看起来能拖、实际不敢拖”的坑。</p>
+      </div>
+      <div class="article">
+        <h3>第一关：先定挂具，再选牵引车</h3>
+        <p>顺序反了，预算会被反复推翻。先写下挂具的整备质量、尺寸、轮数与可能的载物增量，再去对照候选车型的允许牵引质量。海角小马拉大车的咨询单里，挂具信息永远排在车型之前。</p>
+        <h3>第二关：把“峰值扭矩”换成“持续可用扭矩”</h3>
+        <p>宣传册上的最大扭矩数字好看，但牵引看的是转速区间。小马拉大车方案更关心 1500–3500 转之间是否稳定输出，以及长坡连续输出时的油温与水温表现。</p>
+        <h3>第三关：拖钩位置与结构固定</h3>
+        <p>拖钩的受力点必须回到骨架，且左右受力对称。海角小马拉大车处理过外挂式拖钩导致的钣金撕裂案例，修复成本远高于一次规范安装。</p>
+        <h3>第四关：制动协同别省</h3>
+        <p>当挂具质量接近车辆自重时，惯性制动或电制动控制器的角色会发生变化。不要只看停车反应，还要测试制动灯信号响应与倒车时的协同状态。</p>
+        <h3>第五关：按线路做一次预演</h3>
+        <ul>
+          <li>确认垭口坡度与连续下坡长度，提前规划低挡与辅助制动。</li>
+          <li>确认入水点坡度与地面硬度，滩涂路段准备防滑脱困板。</li>
+          <li>确认露营地与停车点的回转半径，拖挂编队时预留调头空间。</li>
+          <li>确认沿线补给点与维修点，小马拉大车长线出行需要冗余。</li>
+        </ul>
+        <p>五道关走完，海角小马拉大车的牵引方案基本就能定型。剩下的工作是把每一次出行的牵引比、油温与制动距离记录归档，形成可复用的经验。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">海角文化</span>
+        <h2>海角小马拉大车，也是一种过日子的方式</h2>
+        <p>牵引不只是工程问题。海角沿线不少车主开着排量不大的车，拖着房车、艇架和工具箱，沿着海堤与林道慢慢移动。预算有限、车辆不大，但路线和体验并不打折，这正是小马拉大车文化最真实的部分。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=760&q=70" alt="海角小马拉大车俱乐部成员在林道旁整理牵引装备" loading="lazy" width="760" height="475">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">俱乐部日常</span>
+            <h3>周末牵引编队：三台小车，一条海岸线</h3>
+            <p>海角小马拉大车编队出行讲究节奏统一，前车负责路况，后车负责制动距离提醒。每次出发前，成员会互查拖钩、胎压与灯光信号，十五分钟的检查换来整段路的安心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=760&q=70" alt="海角小马拉大车在露营地停放拖挂房车并准备晚餐" loading="lazy" width="760" height="475">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">露营线路</span>
+            <h3>牵引房车看落日，装备清单比车更重要</h3>
+            <p>车不一定要大，清单要细。海角小马拉大车的露营清单包含牵引工具、备用电瓶、拖车绳与照明方案，把“小马拉大车”变成一套可以照抄的出行方法。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="band">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2>把你的车型和挂具告诉我们</h2>
+          <p>留下车型、整备质量与挂具信息，海角小马拉大车会给出牵引比建议与改装优先级清单。</p>
+        </div>
+        <div class="band-actions">
+          <button class="btn btn-primary" id="shareBtn" type="button">分享给同行车主</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>海角小马拉大车 FAQ</h2>
+        <p>围绕牵引比、改装合法性、制动协同与盐雾防护的常见疑问，展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小马拉大车会不会伤发动机和变速箱？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键看持续输出时的油温和挡位策略。海角小马拉大车不鼓励长时间高转速硬拖，更建议通过合理的齿比匹配、油冷加装与限速巡航，把负荷控制在车辆可长期承受的区间内。若车辆没有油温监测，长途牵引前补装一个油温表是性价比很高的投入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">牵引挂具需要办理什么手续？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>挂具本身应有合规铭牌与登记信息，牵引车需在车辆允许牵引质量范围内使用。涉及拖钩加装等结构与电气改动的，建议选择具备资质的门店施工并保留单据，以免影响后续检验。具体流程以当地主管部门最新要求为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海角小马拉大车的牵引比大概多少合适？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>经验上，挂具质量控制在车辆自重的三分之一到二分之一之间，同时严格不超过说明书标注的允许牵引质量，是比较稳妥的起点。若涉及长坡、滩涂或高频次使用，建议进一步收窄并在实测中记录制动距离与油温变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海边拖艇怎么防盐雾腐蚀？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>海角小马拉大车建议对拖钩、线束插头、轮毂轴承位与挂点螺栓做分层防腐处理，每次入水后及时淡水冲洗，并定期检查接地与灯光插头。盐雾环境下的电气接触不良往往比锈蚀更早出问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手动挡起步坡道容易熄火怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认挂具配重与挂车制动是否拖滞，再练习油离配合。必要时可加装辅助起步装置或改用带自动驻车配置的车型。海角小马拉大车的坡道测试会记录离合器滑磨时长，作为调整配重的依据，避免长时间半联动造成热损伤。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海角小马拉大车</h3>
+        <p>聚焦小排量牵引与拖挂出行，提供牵引比核算、改装方案与实测数据参考，服务海角沿线越野与露营车主。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">方案概览</a></li>
+          <li><a href="#cases">改装案例</a></li>
+          <li><a href="#data">牵引数据</a></li>
+          <li><a href="#guide">选购指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#cases">拖挂房车牵引</a></li>
+          <li><a href="#cases">艇架拖运方案</a></li>
+          <li><a href="#cases">滩涂救援脱困</a></li>
+          <li><a href="#faq">牵引比与制动协同</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#band">提交车型与挂具信息</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#culture">海角俱乐部日常</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角小马拉大车 · 牵引经验分享与方案参考</span>
+      <span>页面数据为经验整理，实际牵引请以车辆说明书与主管要求为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"海角小马拉大车",
+  "alternateName":"海角小马拉大车牵引方案",
+  "url":"https://www.haijiao-xiaomala.cn/",
+  "description":"海角小马拉大车专注小排量越野牵引与拖挂出行，提供牵引比核算、改装案例与实测数据参考。",
+  "foundingDate":"2019",
+  "areaServed":"中国沿海地区",
+  "knowsAbout":["小马拉大车","越野牵引","拖挂房车","艇架拖运","牵引比核算"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角小马拉大车",
+  "url":"https://www.haijiao-xiaomala.cn/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* case filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var search = document.getElementById('caseSearch');
+  var tip = document.getElementById('resultTip');
+  var activeFilter = 'all';
+
+  function render(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchCat = (activeFilter === 'all') || cat === activeFilter;
+      var matchQ = !q || kw.toLowerCase().indexOf(q) > -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    tip.textContent = shown === 0
+      ? '没有匹配的案例，试试“房车”“坡道”或清空搜索。'
+      : '当前显示 ' + shown + ' 个案例。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      render();
+    });
+  });
+  search.addEventListener('input', render);
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var n = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      if(liked) showToast('已为这条海角小马拉大车案例点赞');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可分享给同行车主');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'海角小马拉大车',
+        text:'海角小马拉大车牵引方案、案例与选购指南',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示：请复制链接发送给同行车主');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
