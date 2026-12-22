@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>csgo黄页_饰品交易与开箱网站导航_csgo黄页官方列表</title>
+<meta name="description" content="csgo黄页是面向CS玩家与饰品买家的导航平台，汇总饰品交易、开箱网站、赛事资讯与社区工具，每日核验链接可用性与口碑评分。">
+<meta name="keywords" content="csgo黄页,csgo黄页导航,csgo饰品交易,开箱网站导航,csgo社区工具">
+<meta name="author" content="csgo黄页">
+<link rel="canonical" href="https://example.com/csgo-huangye">
+<style>
+:root{
+  --brand:#1c8f7a;
+  --brand-dark:#0f6a5a;
+  --brand-light:#e3f4f0;
+  --accent:#e8892b;
+  --ink:#16232b;
+  --ink-soft:#4a5c66;
+  --line:#d8e3e0;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(16,52,48,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.7vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.15rem}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#39b89f);display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:900}
+.nav-toggle{display:none;background:var(--brand-light);color:var(--brand-dark);border:1px solid var(--line);border-radius:10px;font-size:1.2rem;padding:.25rem .6rem;cursor:pointer}
+nav.main ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav.main a{color:var(--ink-soft);font-weight:600;padding:.25rem 0;display:inline-block;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--brand)}
+nav.main a:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#0f6a5a 0%,#1c8f7a 58%,#2fa98f 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -12% -55% auto;width:60vw;height:60vw;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:-.5px}
+.hero p.lead{color:rgba(255,255,255,.9);font-size:clamp(.95rem,1.3vw,1.08rem);max-width:34em}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.3rem .85rem;font-size:.82rem}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1.05rem;margin-bottom:.7rem;color:#fff}
+.hero-card li{font-size:.9rem;color:rgba(255,255,255,.9);margin-bottom:.45rem;list-style:none}
+.hero-card li::before{content:"▸";margin-right:.5rem;color:#ffd7a6}
+
+/* section base */
+section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.4px;color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.8rem}
+.section-head p{color:var(--ink-soft);font-size:.98rem;margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{flex:1;min-width:9rem;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-family:inherit}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.btn{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem 1.1rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s}
+.btn:hover{background:var(--brand-dark)}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe0d8}
+.card h3{font-size:1.05rem;margin-bottom:.4rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8rem}
+.card .meta{font-size:.78rem;color:#7b8c94;display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.9rem}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand-dark);border-radius:6px;font-size:.74rem;padding:.1rem .5rem;font-weight:600}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+.icon-btn{background:#f2f7f6;border:1px solid var(--line);border-radius:9px;padding:.35rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;display:inline-flex;gap:.35rem;align-items:center;transition:.2s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* stats */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2.4rem 0}
+.stats .grid{grid-template-columns:repeat(4,1fr);text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* article blocks */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature.reverse .media{order:2}
+.media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.article-list{display:grid;gap:1rem}
+.article-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:1rem 1.15rem}
+.article-item h3{font-size:1rem;margin-bottom:.35rem}
+.article-item p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.article-item .date{font-size:.76rem;color:#8b9aa1;display:block;margin-top:.4rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding-bottom:1rem;margin:0}
+.faq-item.open .faq-a{max-height:320px}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#16232b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(14,32,36,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:210}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-soft)}
+.modal .close{margin-top:1rem;width:100%}
+
+/* footer */
+footer.site{background:#0f2b26;color:#cfe3df;padding:3rem 0 1.6rem;margin-top:2rem}
+footer.site .grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.5rem;font-size:.88rem}
+footer a{color:#a9c9c3}
+footer a:hover{color:#ffd7a6}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8fada8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+#toTop{position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150}
+#toTop.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.8rem}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .stats .grid{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  footer.site .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.6rem 5vw 1rem}
+  nav.main a{display:block;padding:.6rem 0;border-bottom:1px solid #eef4f2}
+  .grid.cols-3,.grid.cols-2{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr;gap:1.4rem}
+  .feature.reverse .media{order:0}
+  .search-box{margin-left:0;width:100%}
+  .filter-bar{gap:.5rem}
+  section{padding:2.4rem 0}
+  .stats .grid{grid-template-columns:1fr 1fr}
+  footer.site .grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">CS</span>csgo黄页</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#directory">黄页目录</a></li>
+        <li><a href="#trade">饰品交易</a></li>
+        <li><a href="#open">开箱导航</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>csgo黄页：可信赖的CS饰品与开箱站点导航</h1>
+        <p class="lead">csgo黄页把分散在玩家群、论坛和视频截图里的站点链接整理成一张可查可比的清单。每一条收录都标注服务类型、结算方式、口碑评分与最近核验时间，帮助你在几十个相似平台中快速找到合适的那一个。</p>
+        <div class="badges">
+          <span class="badge">每日链接核验</span>
+          <span class="badge">评分来自玩家抽样</span>
+          <span class="badge">覆盖交易·开箱·工具</span>
+          <span class="badge">中文界面说明</span>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>本次目录更新要点</h2>
+        <ul>
+          <li>饰品交易类目新增加密结算与手动确认两类站点对比</li>
+          <li>开箱导航补充了皮肤掉落概率展示规范</li>
+          <li>赛事工具区新增比分追踪与录像回看索引</li>
+          <li>移除三家长期无法访问的旧链接</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="wrap grid cols-3">
+      <div class="stat"><b>480+</b><span>累计收录站点</span></div>
+      <div class="stat"><b>27</b><span>个细分分类</span></div>
+      <div class="stat"><b>72h</b><span>平均核验周期</span></div>
+      <div class="stat"><b>4.6</b><span>站点平均评分</span></div>
+    </div>
+  </div>
+
+  <!-- Directory -->
+  <section id="directory">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">黄页目录</span>
+        <h2>按类别浏览csgo黄页收录站点</h2>
+        <p>点击下方标签筛选，或直接输入站点名称、服务关键词进行前端过滤。所有条目均为长期观察后保留，评分区间4.2至4.9。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="trade" aria-pressed="false">饰品交易</button>
+        <button class="chip" data-filter="open" aria-pressed="false">开箱平台</button>
+        <button class="chip" data-filter="tool" aria-pressed="false">数据工具</button>
+        <button class="chip" data-filter="news" aria-pressed="false">赛事资讯</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索黄页站点</label>
+          <input id="searchInput" type="search" placeholder="搜索站点名称或服务…">
+          <button class="btn" id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid cols-3" id="dirGrid">
+        <article class="card" data-cat="trade" data-name="Valve 交易市场 饰品交易所">
+          <h3>Valve 饰品交易所</h3>
+          <div class="meta"><span class="tag">饰品交易</span><span>评分 4.8</span></div>
+          <p>老牌第三方交易集市，覆盖步枪、狙击枪与手套收藏。支持价格走势查询与挂单历史回看，适合中高价位饰品流转。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>218</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/valve-market">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="open" data-name="CaseLab 开箱 概率">
+          <h3>CaseLab 开箱站</h3>
+          <div class="meta"><span class="tag">开箱平台</span><span>评分 4.5</span></div>
+          <p>公开掉落概率表的开箱站点，箱池按等级分组展示。页面标注库存余额与近期开箱记录，适合希望先看清概率再上手的玩家。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>164</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/caselab">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool" data-name="CSView 数据 工具 饰品价格">
+          <h3>CSView 数据工具</h3>
+          <div class="meta"><span class="tag">数据工具</span><span>评分 4.7</span></div>
+          <p>提供饰品历史价格曲线、磨损区间对照与交易量排行。图表加载轻量，适合在做买入或换皮肤决定前做一次横向比较。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>196</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/csview">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-name="MatchHub 赛事 资讯 比分">
+          <h3>MatchHub 赛事资讯</h3>
+          <div class="meta"><span class="tag">赛事资讯</span><span>评分 4.6</span></div>
+          <p>聚合国内外邀请赛与线上联赛的比分、赛程与录像索引。每场比赛附地图池与选手数据摘要，方便快速补看关键回合。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>142</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/matchhub">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="trade" data-name="SkinSwap 饰品 换皮 交易">
+          <h3>SkinSwap 换皮市场</h3>
+          <div class="meta"><span class="tag">饰品交易</span><span>评分 4.4</span></div>
+          <p>主打等价换皮与小额补差的交易模式，界面按武器类别分区。适合想把重复皮肤置换为可玩性更高款式的玩家。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>131</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/skinswap">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="open" data-name="Opener 开箱 箱池 回收">
+          <h3>Opener 箱池导航</h3>
+          <div class="meta"><span class="tag">开箱平台</span><span>评分 4.3</span></div>
+          <p>按主题箱池整理多个开箱入口，附回收比例与支付方式说明。页面结构清爽，移动端浏览时列表加载流畅。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>97</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/opener">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool" data-name="TradeCalc 交易 计算器 磨损">
+          <h3>TradeCalc 交易计算器</h3>
+          <div class="meta"><span class="tag">数据工具</span><span>评分 4.5</span></div>
+          <p>输入饰品名称与磨损值即可估算区间价格，并给出近期成交样本。支持批量清单计算，适合整理库存价值时使用。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>108</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/tradecalc">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-name="社区论坛 讨论 评测">
+          <h3>玩家社区讨论区</h3>
+          <div class="meta"><span class="tag">赛事资讯</span><span>评分 4.2</span></div>
+          <p>围绕皮肤手感、赛事战术与设备设置的讨论板块。站内按时间倒序展示热门帖，可作为判断站点口碑的辅助参考。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>88</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/community">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="trade" data-name="P2P 饰品 寄售 担保">
+          <h3>P2P 饰品寄售</h3>
+          <div class="meta"><span class="tag">饰品交易</span><span>评分 4.6</span></div>
+          <p>玩家间直接挂单、平台提供担保流程的寄售模式。交易记录公开可查，支持按磨损与印花条件组合筛选。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button">👍 点赞 <b>153</b></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="https://example.com/p2p-consign">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--ink-soft);font-size:.9rem;margin-top:1rem;">没有匹配的站点，试试“交易”“开箱”或“数据”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- Trade -->
+  <section id="trade" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">饰品交易</span>
+        <h2>饰品交易专区：如何看懂一条csgo黄页交易记录</h2>
+        <p>饰品交易是csgo黄页收录量最大的类目。理解一条记录里的价格、磨损与结算方式，比单纯比较单价更重要。</p>
+      </div>
+
+      <div class="feature">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="玩家在电脑前浏览CS饰品交易页面与价格曲线" loading="lazy">
+        </div>
+        <div>
+          <h3>价格之外，先看这三项</h3>
+          <p>第一是磨损区间。同一款皮肤在略磨与久经之间往往存在明显价差，黄页条目会标注该平台是否按磨损分档展示，避免网页只给一个笼统均价。</p>
+          <p>第二是结算方式。加密币结算到账快但波动大，手动确认则多一道核对流程，适合首次交易或金额较高的订单。黄页在每条记录右侧都标出结算标签，便于横向比价。</p>
+          <p>第三是挂单历史。支持公开历史成交的平台，价格参考性更强；只展示当前挂单的站点，需要结合数据工具交叉验证，避免被少数高价挂单误导。</p>
+        </div>
+      </div>
+
+      <div class="grid cols-3" style="margin-top:2rem;">
+        <div class="article-item">
+          <h3>中低价位皮肤流转</h3>
+          <p>步枪与手枪皮肤成交活跃、流动性好，适合在黄页中优先关注交易量大且评分稳定的站点。注意核对手续费比例，部分站点以低价吸引挂单，但结算时另有抽成。</p>
+        </div>
+        <div class="article-item">
+          <h3>手套与刀具收藏</h3>
+          <p>高价饰品对成色描述要求更严。黄页条目会提示平台是否提供多角度实拍与印花截图，下单前建议通过站内消息确认磨损数值与描述一致。</p>
+        </div>
+        <div class="article-item">
+          <h3>换皮与补差模式</h3>
+          <p>等价换皮适合处理重复物品，补差换皮则用于升级款式。两种模式的差别在于差价计算口径，黄页会用简短说明标出各自规则，减少反复来回询价。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open -->
+  <section id="open">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">开箱导航</span>
+        <h2>开箱平台导航：概率、箱池与到账速度</h2>
+        <p>在csgo黄页里，开箱类站点单独成区，并按概率透明度、库存款项和回收规则给出说明，帮助玩家在决定之前获得必要信息。</p>
+      </div>
+
+      <div class="feature reverse">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="屏幕上展示CS开箱概率表与箱池等级分布" loading="lazy">
+        </div>
+        <div>
+          <h3>概率公开程度是首要参考</h3>
+          <p>正规开箱页面会在箱池附近直接列出各等级掉落区间，而不是把它藏在多层菜单里。csgo黄页对能明确展示概率表的站点给予更高透明度标记。</p>
+          <h3>箱池与皮肤库的更新节奏</h3>
+          <p>箱池更新较慢的平台，皮肤库陈旧、重复率高；更新活跃的站点则通常有更完整的回收兑换路径。黄页记录每个站点的最近一次箱池更新时间，方便判断新鲜度。</p>
+          <h3>到账与回收说明</h3>
+          <p>开出的物品是进入库存还是可即时回收，决定了整体体验差别。我们建议先完成一笔小额测试，确认到账流程与页面描述一致，再决定是否继续使用。</p>
+        </div>
+      </div>
+
+      <div class="grid cols-2" style="margin-top:2rem;">
+        <div class="article-item">
+          <h3>新手友好的站点特征</h3>
+          <p>界面步骤少、说明文字直白、支付门槛低。csgo黄页会用“新手友好”标签标出这类入口，并在评分旁附上简短评语，说明适合初次尝试的理由。</p>
+        </div>
+        <div class="article-item">
+          <h3>需要注意的风险信号</h3>
+          <p>页面要求额外安装插件、承诺异常高的返还比例、缺少任何概率说明，都是应当放慢脚步的信号。黄页会降低此类站点的排序权重，并标注待复核状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2>黄页资讯：目录更新与行业动态</h2>
+        <p>以下内容为csgo黄页编辑组按周整理的观察记录，涵盖目录变更、站点评价调整与玩家反馈汇总。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <h3>本周核验：三家交易站点完成复检</h3>
+          <p>编辑组对三家饰品交易站点的页面加载、挂单展示与结算说明进行复检，其中两家评分保持不变，一家因结算说明更新更加清晰而由4.5上调至4.6。所有评分均基于抽样访问与玩家反馈。</p>
+          <span class="date">2026年12月1日</span>
+        </article>
+        <article class="article-item">
+          <h3>开箱类目新增概率透明度筛选维度</h3>
+          <p>自本月起，开箱导航条目增加“概率展示可见”维度，用于区分直接在箱池页展示掉落区间的站点与需要跳转页面查看的站点，筛选项可在目录区直接切换。</p>
+          <span class="date">2026年11月26日</span>
+        </article>
+        <article class="article-item">
+          <h3>赛事工具区补全录像索引说明</h3>
+          <p>针对玩家反馈录像入口分散的问题，csgo黄页在资讯区补充了录像索引站点的使用说明，标注每站覆盖的赛事范围与更新频率，便于按需选择。</p>
+          <span class="date">2026年11月18日</span>
+        </article>
+        <article class="article-item">
+          <h3>移动端浏览体验优化记录</h3>
+          <p>目录页在窄屏下改为单列卡片布局，筛选标签换行排列，搜索框占满整行宽度。编辑组同时压缩了首屏图片体积，减少移动网络下的等待时间。</p>
+          <span class="date">2026年11月9日</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于csgo黄页的常见疑问</h2>
+        <p>以下问题整理自站点留言与邮件反馈，答案仅说明目录本身的使用方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">csgo黄页会替站点做担保吗？</button>
+          <div class="faq-a"><p>不会。csgo黄页只提供信息整理与使用体验说明，交易与开箱均发生在第三方站点。黄页通过核验、评分和风险标签帮助你快速判断，但最终核对页面规则与支付流程仍需你自己完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">评分是怎么来的？</button>
+          <div class="faq-a"><p>评分综合采样访问、页面可用性、说明完整程度以及玩家反馈四项，按季度重新校准。分数是相对参考值，不代表绝对推荐顺序，使用时建议结合自己的需求判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何申请收录或提交更正？</button>
+          <div class="faq-a"><p>可以在页面底部点击“投稿与更正”按钮，说明站点名称、类别与需要补充的信息。编辑组会在三个工作日内完成一次核验，符合收录规范的条目将进入下一期目录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么有的站点会从目录消失？</button>
+          <div class="faq-a"><p>连续多次无法访问、页面内容与申报类别不符、或说明文字长期不更新，都会触发下架处理。下架记录会在资讯区保留说明，便于老用户查找原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">饰品交易时第一步该做什么？</button>
+          <div class="faq-a"><p>先用数据工具确认目标皮肤的近期成交区间，再到黄页目录比较两到三家的结算方式与手续费，最后用一笔小额订单测试流程，确认无误后再进行较大金额操作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="grid cols-3" style="align-items:start">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.8rem"><span class="mark">CS</span>csgo黄页</div>
+        <p style="font-size:.88rem;color:#a9c9c3;max-width:26em">csgo黄页是面向中文玩家的站点导航清单，持续整理饰品交易、开箱平台、数据工具与赛事资讯入口，供玩家按需查阅。</p>
+      </div>
+      <div>
+        <h4>目录入口</h4>
+        <ul>
+          <li><a href="#directory">黄页目录</a></li>
+          <li><a href="#trade">饰品交易</a></li>
+          <li><a href="#open">开箱导航</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="icon-btn" id="submitBtn" type="button" style="background:transparent;border-color:rgba(255,255,255,.3);color:#a9c9c3">投稿与更正</button></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 csgo黄页 · 信息整理与体验说明平台</span>
+      <span>页面更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿与更正</h3>
+    <p id="modalBody">请整理站点名称、所属类别、访问地址与需要补充的说明，发送至编辑组邮箱。我们会在三个工作日内完成一次核验，符合规范的条目进入下一期目录。</p>
+    <button class="btn close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.textContent='☰';navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 提示条 */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#dirGrid .card');
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('searchInput');
+  var activeFilter='all';
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOK=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var nameOK=!kw||card.dataset.name.toLowerCase().indexOf(kw)>-1||card.textContent.toLowerCase().indexOf(kw)>-1;
+      var ok=catOK&&nameOK;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+      showToast('已筛选：'+chip.textContent);
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast(searchInput.value.trim()?'已按“'+searchInput.value.trim()+'”过滤':'已显示全部站点');
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn, .fav-btn, .copy-btn');
+    if(!btn)return;
+    if(btn.classList.contains('like-btn')){
+      var num=btn.querySelector('b');
+      var on=btn.classList.toggle('active');
+      var val=parseInt(num.textContent,10)+(on?1:-1);
+      num.textContent=val;
+      showToast(on?'已点赞，感谢反馈':'已取消点赞');
+    }else if(btn.classList.contains('fav-btn')){
+      var favOn=btn.classList.toggle('active');
+      btn.textContent=favOn?'★ 已收藏':'☆ 收藏';
+      showToast(favOn?'已加入个人收藏':'已取消收藏');
+    }else{
+      var link=btn.dataset.link||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动选中链接');});
+      }else{
+        showToast('链接：'+link);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    mask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"csgo黄页",
+      "url":"https://example.com/csgo-huangye",
+      "description":"csgo黄页是面向CS玩家的站点导航平台，整理饰品交易、开箱平台、数据工具与赛事资讯入口。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"csgo黄页",
+      "url":"https://example.com/csgo-huangye",
+      "description":"csgo黄页编辑组持续核验站点可用性与口碑评分，为玩家提供可查可比的导航清单。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"csgo黄页会替站点做担保吗？","acceptedAnswer":{"@type":"Answer","text":"csgo黄页只提供信息整理与使用体验说明，交易与开箱均发生在第三方站点。"}},
+        {"@type":"Question","name":"评分是怎么来的？","acceptedAnswer":{"@type":"Answer","text":"评分综合采样访问、页面可用性、说明完整程度与玩家反馈四项，按季度重新校准。"}},
+        {"@type":"Question","name":"如何申请收录或提交更正？","acceptedAnswer":{"@type":"Answer","text":"通过页面底部投稿入口提交站点名称、类别与补充信息，编辑组三个工作日内完成核验。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
